@@ -1,0 +1,9 @@
+# Raspberry PI Based NAS
+
+[Original post](https://rolanfonseca.com/index.php/projects/raspberry-pi-based-nas/)
+
+<img width="600" height="400" src="images/600px-Raspberry_Pi_B_illustration.svg_.png" class="attachment-large size-large" alt="Raspberry PI Based NAS" loading="eager" fetchpriority="high" decoding="async" />
+
+<h4>This was an old project that I did about two years ago, it served its purpose after some time, and about six months ago I decided to re-utilize the Raspberry Pi hardware for a different project (the Raspberry Pi DNS server that I mentioned in this website). For this project, I bought a Raspberry Pi in which I used Raspbian Linux as the OS for the machine and on top of that installed Open Media Vault as my open-source NAS software. I utilized the Raspberry Pi with Open Media Vault as my personal NAS server that I was able to access from any computer or a smartphone within my own network, I utilized the NAS to store pictures, videos, documents, and many other files. Unfortunately, after about a year of use the performance was greatly reduced since a Raspberry Pi was not powerful enough to handle data transfers at an acceptable speed, and also the open media vault software was not the best NAS software out there either. Due to these conditions, I decided to repurpose the Raspberry Pi for a different project and to create a different NAS with more powerful equipment. After utilizing it for a long time, I retired the Raspberry Pi, which is why I, unfortunately, do not have any pictures of this project working, but I will attach a picture of the Raspberry Pi hardware functioning still as a DNS server. </p>
+<p> Raspberry PI running my network&#8217;s DNS server:</h4>
+<p> <img decoding="async" src="images/FRASPBERRY-DNS.jpg" alt="" width="1988" height="2186" class="size-full wp-image-211" /></p>
