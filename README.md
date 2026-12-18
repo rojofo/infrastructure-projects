@@ -18,6 +18,7 @@ Copies of the project posts from [rolanfonseca.com](https://rolanfonseca.com/). 
 - [Local AI Inference Stack](local-ai-inference-stack/README.md)
 - [Minecraft Server Relay Proxy](minecraft-server-relay-proxy/README.md)
 - [MoE Frontier Model on one GPU](moe-frontier-model-on-one-gpu/README.md)
+- [Offline Library with AI Integration](offline-library-with-ai-integration/README.md)
 - [PFsense-Based Custom Router](pfsense-based-custom-router/README.md)
 - [Phone Line Testing AI Agent](phone-line-testing-ai-agent/README.md)
 - [Portfolio Site Rebuild](portfolio-site-rebuild/README.md)
